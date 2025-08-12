@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary AAROHI ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffeef7 0%, #ffe0f1 50%, #ffd4e8 100%);
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+            color: #444;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .main-heading {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            color: #d63384;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease-out;
+            text-shadow: 0 2px 10px rgba(214, 51, 132, 0.2);
+            text-align: center;
+        }
+
+        .anniversary-date {
+            font-size: clamp(1.2rem, 3vw, 1.5rem);
+            color: #888;
+            text-align: center;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        .cake-container {
+            display: flex;
+            justify-content: center;
+            margin: 2rem 0;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+
+        .anniversary-cake {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(214, 51, 132, 0.15);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            max-width: 300px;
+        }
+
+        .cake-emoji {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            animation: bounce 2s infinite;
+        }
+
+        .cake-text {
+            font-size: 1.1rem;
+            color: #d63384;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .cake-subtext {
+            font-size: 0.9rem;
+            color: #666;
+            font-weight: 300;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        .timeline {
+            margin: 4rem 0;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(to bottom, #ff6b9d, #e84393, #d63384);
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin: 3rem 0;
+            animation: fadeInUp 1s ease-out both;
+        }
+
+        .timeline-item:nth-child(1) { animation-delay: 0.6s; }
+        .timeline-item:nth-child(2) { animation-delay: 0.8s; }
+        .timeline-item:nth-child(3) { animation-delay: 1s; }
+        .timeline-item:nth-child(4) { animation-delay: 1.2s; }
+
+        .timeline-content {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(214, 51, 132, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            width: 45%;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: 55%;
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 0;
+            height: 0;
+            border: 15px solid transparent;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content::before {
+            right: -30px;
+            border-left-color: rgba(255, 255, 255, 0.9);
+            transform: translateY(-50%);
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::before {
+            left: -30px;
+            border-right-color: rgba(255, 255, 255, 0.9);
+            transform: translateY(-50%);
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 20px;
+            height: 20px;
+            background: #d63384;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            border: 4px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 0 20px rgba(214, 51, 132, 0.3);
+        }
+
+        .timeline-date {
+            font-size: 0.9rem;
+            color: #d63384;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-title {
+            font-size: 1.3rem;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-text {
+            color: #666;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        .hidden-gifts {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 4rem 0;
+            flex-wrap: wrap;
+        }
+
+        .gift-box {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(214, 51, 132, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            min-width: 180px;
+            animation: fadeInUp 1s ease-out both;
+        }
+
+        .gift-box:nth-child(1) { animation-delay: 1.4s; }
+        .gift-box:nth-child(2) { animation-delay: 1.6s; }
+        .gift-box:nth-child(3) { animation-delay: 1.8s; }
+
+        .gift-box:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(214, 51, 132, 0.2);
+        }
+
+        .gift-emoji {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .gift-text {
+            font-size: 0.9rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .gift-content {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(214, 51, 132, 0.2);
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.5;
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.5s ease;
+        }
+
+        .gift-content.show {
+            opacity: 1;
+            max-height: 200px;
+        }
+
+        .surprise-button {
+            background: linear-gradient(135deg, #ff6b9d, #e84393);
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(232, 67, 147, 0.3);
+            animation: fadeInUp 1s ease-out 2s both;
+            position: relative;
+            overflow: hidden;
+            display: block;
+            margin: 2rem auto;
+        }
+
+        .surprise-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .surprise-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 30px rgba(232, 67, 147, 0.4);
+        }
+
+        .surprise-button:hover::before {
+            left: 100%;
+        }
+
+        .hidden-message {
+            max-width: 600px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            font-size: clamp(1rem, 2.2vw, 1.1rem);
+            line-height: 1.7;
+            color: #555;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+            box-shadow: 0 15px 40px rgba(214, 51, 132, 0.15);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            text-align: center;
+        }
+
+        .hidden-message.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .footer {
+            text-align: center;
+            margin: 4rem 0 2rem;
+            font-size: 0.9rem;
+            color: #888;
+            font-weight: 300;
+            animation: fadeIn 2s ease-out 2.5s both;
+        }
+
+        .bunny {
+            position: fixed;
+            font-size: 2rem;
+            opacity: 0.4;
+            pointer-events: none;
+            z-index: 1;
+            animation: float-up linear infinite;
+        }
+
+        @keyframes float-up {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0.4;
+            }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-content {
+                width: calc(100% - 80px);
+                margin-left: 80px !important;
+            }
+            
+            .timeline-content::before {
+                left: -30px !important;
+                border-right-color: rgba(255, 255, 255, 0.9) !important;
+                border-left-color: transparent !important;
+            }
+            
+            .timeline-dot {
+                left: 30px;
+            }
+            
+            .hidden-gifts {
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+            
+            .gift-box {
+                min-width: 280px;
+            }
+            
+            .anniversary-cake {
+                max-width: 250px;
+                padding: 1.5rem;
+            }
+            
+            .cake-emoji {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .timeline-content {
+                width: calc(100% - 60px);
+                margin-left: 60px !important;
+                padding: 1.5rem;
+            }
+            
+            .gift-box {
+                min-width: 100%;
+                padding: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-heading">Happy 1st Anniversary, AAROHI ❤️</h1>
+        <p class="anniversary-date">29th August 2024 - 29th August 2025</p>
+        
+        <div class="cake-container">
+            <div class="anniversary-cake">
+                <div class="cake-emoji">🎂</div>
+                <div class="cake-text">1 Year of Us</div>
+                <div class="cake-subtext">365 days of love & laughter</div>
+            </div>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">29th August 2024</div>
+                    <div class="timeline-title">🌟 Our Beautiful Beginning</div>
+                    <div class="timeline-text">
+                        The day our hearts chose each other. From that very first moment, I knew you were someone special. Your smile lit up my world and suddenly everything made sense. This was the start of our incredible journey together.
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">September - October 2024</div>
+                    <div class="timeline-title">💭 Late Night Conversations</div>
+                    <div class="timeline-text">
+                        Those endless midnight talks where time seemed to stand still. We shared our dreams, fears, silly jokes, and deep thoughts. Every conversation brought us closer, and I found myself falling for your beautiful mind and gentle heart.
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">November 2024 - February 2025</div>
+                    <div class="timeline-title">🏠 Finding Our Safe Space</div>
+                    <div class="timeline-text">
+                        You became my safe harbor in this chaotic world. In your presence, I found peace, comfort, and a love I never thought possible. Every day with you felt like coming home. You showed me what it means to be truly understood and cherished.
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <div class="timeline-date">March - August 2025</div>
+                    <div class="timeline-title">🚀 Growing Together</div>
+                    <div class="timeline-text">
+                        Through every challenge, celebration, and quiet moment in between, we've grown stronger together. You've been my biggest supporter, my adventure buddy, and my greatest love. Here's to all the beautiful memories we've created and all the ones yet to come.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hidden-gifts">
+            <div class="gift-box" onclick="openGift(1)">
+                <span class="gift-emoji">🎁</span>
+                <div class="gift-text">Click for a love note</div>
+                <div class="gift-content" id="gift1">
+                    "Every morning I wake up grateful that I get to love you for another day. Your laugh is my favorite sound, your smile is my favorite sight, and your love is my favorite feeling in the world." 💕
+                </div>
+            </div>
+
+            <div class="gift-box" onclick="openGift(2)">
+                <span class="gift-emoji">🌸</span>
+                <div class="gift-text">A promise for you</div>
+                <div class="gift-content" id="gift2">
+                    "I promise to love you through every season of life - in your brightest moments and your darkest days. I promise to grow with you, laugh with you, and build a beautiful future together. You are my always and forever." 🌹
+                </div>
+            </div>
+
+            <div class="gift-box" onclick="openGift(3)">
+                <span class="gift-emoji">✨</span>
+                <div class="gift-text">What you mean to me</div>
+                <div class="gift-content" id="gift3">
+                    "You are my sunshine on cloudy days, my calm in every storm, my biggest adventure and my sweetest peace. You've made me a better person just by being you. Thank you for choosing to love me every single day." 🌟
+                </div>
+            </div>
+        </div>
+
+        <button class="surprise-button" onclick="revealSurprise()">
+            💖 One More Surprise, My Love
+        </button>
+        
+        <div id="hiddenMessage" class="hidden-message">
+            <h3 style="color: #d63384; margin-bottom: 1rem;">💌 My Dearest AAROHI 💌</h3>
+            <p>As I sit here writing this, my heart is overflowing with love for you. This past year has been the most beautiful chapter of my life, and it's all because of you.</p>
+            <br>
+            <p>You are not just my girlfriend, you are my best friend, my confidant, my biggest supporter, and my greatest love. You've shown me what it means to be truly, deeply, completely loved.</p>
+            <br>
+            <p>I love the way you scrunch your nose when you laugh, how you get excited about little things, your kindness towards everyone you meet, and how you make even ordinary moments feel magical.</p>
+            <br>
+            <p><strong>Here's to our second year together, AAROHI. I can't wait to create a million more memories with you. I love you more than words could ever express. 💖✨</strong></p>
+        </div>
+    </div>
+    
+    <div class="footer">
+        Made with ❤️ for AAROHI — 29.08.2025
+    </div>
+
+    <script>
+        function revealSurprise() {
+            const hiddenMessage = document.getElementById('hiddenMessage');
+            const button = document.querySelector('.surprise-button');
+            
+            if (!hiddenMessage.classList.contains('show')) {
+                hiddenMessage.classList.add('show');
+                button.textContent = '💕 Thank you for this beautiful year, my love';
+                button.style.background = 'linear-gradient(135deg, #ff8fab, #ff6b9d)';
+                
+                // Scroll to the message smoothly
+                setTimeout(() => {
+                    hiddenMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 300);
+            }
+        }
+
+        function openGift(giftNumber) {
+            const giftContent = document.getElementById('gift' + giftNumber);
+            const giftBox = giftContent.parentElement;
+            
+            if (!giftContent.classList.contains('show')) {
+                giftContent.classList.add('show');
+                giftBox.style.background = 'linear-gradient(135deg, rgba(255, 107, 157, 0.1), rgba(255, 255, 255, 0.95))';
+                giftBox.querySelector('.gift-text').textContent = 'Thank you for opening! 💕';
+            }
+        }
+
+        function createBunny() {
+            const bunny = document.createElement('div');
+            bunny.className = 'bunny';
+            bunny.innerHTML = '🐇🎀';
+            
+            bunny.style.left = Math.random() * 100 + 'vw';
+            
+            const duration = 15 + Math.random() * 10;
+            bunny.style.animationDuration = duration + 's';
+            bunny.style.animationDelay = Math.random() * 5 + 's';
+            
+            const size = 0.8 + Math.random() * 0.6;
+            bunny.style.transform = `scale(${size})`;
+            
+            document.body.appendChild(bunny);
+            
+            setTimeout(() => {
+                if (bunny && bunny.parentNode) {
+                    bunny.parentNode.removeChild(bunny);
+                }
+            }, (duration + 5) * 1000);
+        }
+
+        function startBunnyAnimation() {
+            createBunny();
+            const nextBunnyDelay = 3000 + Math.random() * 3000;
+            setTimeout(startBunnyAnimation, nextBunnyDelay);
+        }
+
+        window.addEventListener('load', () => {
+            setTimeout(startBunnyAnimation, 1000);
+        });
+
+        // Add sparkle effect to timeline dots
+        document.addEventListener('DOMContentLoaded', function() {
+            const dots = document.querySelectorAll('.timeline-dot');
+            dots.forEach((dot, index) => {
+                setTimeout(() => {
+                    dot.style.animation = 'bounce 2s infinite';
+                    dot.style.animationDelay = (index * 0.2) + 's';
+                }, 2000 + (index * 500));
+            });
+        });
+    </script>
+</body>
+</html>
